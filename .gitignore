@@ -1,0 +1,8 @@
+data/NEU-DET/
+data/X-SDD/
+models/leave_one_out/
+models/seed_*.pt
+inspections/
+.venv/
+__pycache__/
+.pytest_cache/
